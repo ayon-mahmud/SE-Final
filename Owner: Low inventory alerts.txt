@@ -1,0 +1,1 @@
+The owner receives alerts when inventory stock falls below the minimum level.
