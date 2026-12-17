@@ -1,0 +1,1 @@
+The manager generates performance reports summarizing farm and sales results.
